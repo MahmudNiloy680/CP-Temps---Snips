@@ -3,6 +3,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+using i128 = __int128_t;
 using ll = long long;
 using ull = unsigned long long;
 using ld = long double;
